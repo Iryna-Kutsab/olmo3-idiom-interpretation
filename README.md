@@ -49,6 +49,8 @@ The model will receive the same classification instruction together with several
 
 Both strategies will be evaluated using the same test sentences. Few-shot examples will be kept separate from the test data.
 
+The same few-shot examples will be used in the same order for each test sentence. Each classification will be performed in an independent session to prevent previous interactions from influencing the results.
+
 The model will be instructed to return one of two labels: `LITERAL` or `FIGURATIVE`.
 
 The prompts will be tested and refined iteratively. Any changes and the reasons behind them will be documented to make the experimental process transparent and reproducible.
