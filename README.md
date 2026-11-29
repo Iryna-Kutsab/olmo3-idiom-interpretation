@@ -31,6 +31,8 @@ Each sentence will be manually annotated with one of two labels:
 
 The dataset will aim to include a balanced number of examples from both categories and a variety of contextual conditions.
 
+The dataset will include both clear and less explicit contexts to examine whether the model can distinguish between literal and figurative meanings under different levels of contextual information.
+
 The final selection of expressions, data sources, and annotation procedure will be documented during the project.
 
 ## 5. Experimental Methodology
@@ -48,6 +50,8 @@ The model will receive the same classification instruction together with several
 Both strategies will be evaluated using the same test sentences. Few-shot examples will be kept separate from the test data.
 
 The model will be instructed to return one of two labels: `LITERAL` or `FIGURATIVE`.
+
+The prompts will be tested and refined iteratively. Any changes and the reasons behind them will be documented to make the experimental process transparent and reproducible.
 
 ## 6. Tools and Automation
 
