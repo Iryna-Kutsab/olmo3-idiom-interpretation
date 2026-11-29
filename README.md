@@ -20,18 +20,26 @@ The model was chosen because of its publicly available weights, training resourc
 
 The model will be run locally using **Ollama**.
 
+
 ## 4. Dataset
 
-The project will use a small dataset of approximately **100 English sentences** containing expressions that can occur in both literal and figurative contexts.
+The project will use a manually annotated dataset of **100 English sentences** based on **25 idiomatic expressions** that allow both literal and figurative interpretations.
+
+Each expression will be represented by four sentences:
+
+- One clear literal context
+- One less explicit literal context
+- One clear figurative context
+- One less explicit figurative context
+
+This will result in a balanced dataset of **50 literal and 50 figurative examples**.
 
 Each sentence will be manually annotated with one of two labels:
 
 - **LITERAL:** The expression is used in its literal meaning.
 - **FIGURATIVE:** The expression conveys an idiomatic or figurative meaning.
 
-The dataset will aim to include a balanced number of examples from both categories and a variety of contextual conditions.
-
-The dataset will include both clear and less explicit contexts to examine whether the model can distinguish between literal and figurative meanings under different levels of contextual information.
+The contexts will vary in how clearly they indicate the intended interpretation. Less explicit contexts will still be designed to allow a reasonably clear distinction between literal and figurative meanings.
 
 The final selection of expressions, data sources, and annotation procedure will be documented during the project.
 
@@ -94,17 +102,17 @@ Particular attention will be paid to cases in which the model incorrectly identi
 
 The project will be organised into the following directories:
 
-- `data/` — Dataset and reference annotations.
-- `prompts/` — Prompt templates and their revisions.
-- `code/` — Python scripts for running the experiment and evaluating results.
-- `outputs/` — Model responses and experiment logs.
-- `analysis/` — Evaluation results, tables, and visualisations.
+- `data/` - Dataset and reference annotations.
+- `prompts/` - Prompt templates and their revisions.
+- `code/` - Python scripts for running the experiment and evaluating results.
+- `outputs/` - Model responses and experiment logs.
+- `analysis/` - Evaluation results, tables, and visualisations.
 
-The directories will be populated as the project progresses.
+The necessary files will be added to these directories as the project progresses.
 
 ## 10. Current Project Status
 
-**Planning stage — November 2026**
+**Planning stage - November 2026**
 
 OLMo 3 7B Instruct has been installed locally using Ollama.
 
@@ -116,7 +124,7 @@ The main dataset, automated experiments, and analysis are still in preparation.
 
 ## 11. References and Resources
 
-- [OLMo 3 7B Instruct — Hugging Face](https://huggingface.co/allenai/Olmo-3-7B-Instruct)
-- [OLMo 3 — Allen Institute for AI](https://allenai.org/blog/olmo3)
+- [OLMo 3 7B Instruct - Hugging Face](https://huggingface.co/allenai/Olmo-3-7B-Instruct)
+- [OLMo 3 - Allen Institute for AI](https://allenai.org/blog/olmo3)
 - [Ollama](https://ollama.com/)
-- [Ollama Experiments — Example GitHub Repository](https://github.com/HeyItsBATMAN/ollama-experiments)
+- [Ollama Experiments - Example GitHub Repository](https://github.com/HeyItsBATMAN/ollama-experiments)
